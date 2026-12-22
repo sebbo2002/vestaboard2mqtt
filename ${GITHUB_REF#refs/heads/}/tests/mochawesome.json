@@ -5,9 +5,9 @@
     "passes": 19,
     "pending": 0,
     "failures": 0,
-    "start": "2026-12-21T08:55:35.601Z",
-    "end": "2026-12-21T08:55:35.625Z",
-    "duration": 24,
+    "start": "2026-12-22T18:26:47.052Z",
+    "end": "2026-12-22T18:26:47.086Z",
+    "duration": 34,
     "testsRegistered": 19,
     "passPercent": 100,
     "pendingPercent": 0,
@@ -18,7 +18,7 @@
   },
   "results": [
     {
-      "uuid": "a775e60f-0a3f-46bf-b577-ceed486386af",
+      "uuid": "27f5d595-f45a-4714-9d9f-de6b9243b0dd",
       "title": "",
       "fullFile": "",
       "file": "",
@@ -27,7 +27,7 @@
       "tests": [],
       "suites": [
         {
-          "uuid": "a0035cee-ad3d-4cff-92e5-71c278ea6103",
+          "uuid": "0504c32a-299d-4585-9626-17a1e7ef1922",
           "title": "Cache",
           "fullFile": "/home/runner/work/vestaboard2mqtt/vestaboard2mqtt/test/lib/cache.ts",
           "file": "/test/lib/cache.ts",
@@ -36,7 +36,7 @@
           "tests": [],
           "suites": [
             {
-              "uuid": "0287274e-4634-471e-9f52-21349792b2fd",
+              "uuid": "e690bf63-dc6f-45af-94f9-52db66523a79",
               "title": "set() / get() / delete()",
               "fullFile": "/home/runner/work/vestaboard2mqtt/vestaboard2mqtt/test/lib/cache.ts",
               "file": "/test/lib/cache.ts",
@@ -56,15 +56,15 @@
                   "context": null,
                   "code": "const cache=new import_cache.default(\"tests\");assert.strictEqual(await cache.get(\"test\"),null);await cache.set(\"test\",\"foo\");assert.strictEqual(await cache.get(\"test\"),\"foo\");await cache.delete(\"test\")",
                   "err": {},
-                  "uuid": "9629042a-847f-4030-98ca-ca2feae36025",
-                  "parentUUID": "0287274e-4634-471e-9f52-21349792b2fd",
+                  "uuid": "6ce76f75-a164-4127-8fce-513fe3e63124",
+                  "parentUUID": "e690bf63-dc6f-45af-94f9-52db66523a79",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "9629042a-847f-4030-98ca-ca2feae36025"
+                "6ce76f75-a164-4127-8fce-513fe3e63124"
               ],
               "failures": [],
               "pending": [],
@@ -85,7 +85,7 @@
           "_timeout": 2000
         },
         {
-          "uuid": "46272c76-2a4e-4483-a8fb-6a07d051aa4a",
+          "uuid": "8e9f0af9-ed43-49a7-b7da-dfdb5e3686b4",
           "title": "Calendar",
           "fullFile": "/home/runner/work/vestaboard2mqtt/vestaboard2mqtt/test/lib/calendar.ts",
           "file": "/test/lib/calendar.ts",
@@ -94,7 +94,7 @@
           "tests": [],
           "suites": [
             {
-              "uuid": "e47d15d5-c743-456f-b932-25c8f66b08a7",
+              "uuid": "ff67a032-1571-4505-a2cc-2f30c67ca973",
               "title": "isSameDay()",
               "fullFile": "/home/runner/work/vestaboard2mqtt/vestaboard2mqtt/test/lib/calendar.ts",
               "file": "/test/lib/calendar.ts",
@@ -114,8 +114,8 @@
                   "context": null,
                   "code": "const a=new Date;const b=new Date;assert.equal(import_calendar.default.isSameDay(a,b),true)",
                   "err": {},
-                  "uuid": "278da6a6-2993-4b21-ba30-b1e60a29f6bd",
-                  "parentUUID": "e47d15d5-c743-456f-b932-25c8f66b08a7",
+                  "uuid": "7cf7c0a1-9eb1-4b8f-b69b-07ebb95747ff",
+                  "parentUUID": "ff67a032-1571-4505-a2cc-2f30c67ca973",
                   "isHook": false,
                   "skipped": false
                 },
@@ -123,7 +123,7 @@
                   "title": "should work (2)",
                   "fullTitle": "Calendar isSameDay() should work (2)",
                   "timedOut": false,
-                  "duration": 1,
+                  "duration": 0,
                   "state": "passed",
                   "speed": "fast",
                   "pass": true,
@@ -132,21 +132,21 @@
                   "context": null,
                   "code": "const a=new Date(\"2022-01-10T10:35:00.000Z\");const b=new Date(\"2022-02-10T10:35:00.000Z\");assert.equal(import_calendar.default.isSameDay(a,b),false)",
                   "err": {},
-                  "uuid": "9daf8e60-4666-4eac-ba64-d5df97e6c9b7",
-                  "parentUUID": "e47d15d5-c743-456f-b932-25c8f66b08a7",
+                  "uuid": "f7a92b13-92e8-43bb-83dd-c15c9ca58104",
+                  "parentUUID": "ff67a032-1571-4505-a2cc-2f30c67ca973",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "278da6a6-2993-4b21-ba30-b1e60a29f6bd",
-                "9daf8e60-4666-4eac-ba64-d5df97e6c9b7"
+                "7cf7c0a1-9eb1-4b8f-b69b-07ebb95747ff",
+                "f7a92b13-92e8-43bb-83dd-c15c9ca58104"
               ],
               "failures": [],
               "pending": [],
               "skipped": [],
-              "duration": 1,
+              "duration": 0,
               "root": false,
               "rootEmpty": false,
               "_timeout": 2000
@@ -162,7 +162,7 @@
           "_timeout": 2000
         },
         {
-          "uuid": "98f2019b-7cd6-4ea4-8807-ad4eb606681e",
+          "uuid": "1ed276da-13e7-45ca-a38b-a07695b5cc84",
           "title": "Message",
           "fullFile": "/home/runner/work/vestaboard2mqtt/vestaboard2mqtt/test/lib/message.ts",
           "file": "/test/lib/message.ts",
@@ -171,7 +171,7 @@
           "tests": [],
           "suites": [
             {
-              "uuid": "340526fe-523c-49f8-8bcd-f0d59c50301a",
+              "uuid": "7d0caac5-dd9b-4d55-bf1d-42d4041b5b32",
               "title": "write()",
               "fullFile": "/home/runner/work/vestaboard2mqtt/vestaboard2mqtt/test/lib/message.ts",
               "file": "/test/lib/message.ts",
@@ -182,7 +182,7 @@
                   "title": "should start writing from top/left",
                   "fullTitle": "Message write() should start writing from top/left",
                   "timedOut": false,
-                  "duration": 2,
+                  "duration": 3,
                   "state": "passed",
                   "speed": "fast",
                   "pass": true,
@@ -191,8 +191,8 @@
                   "context": null,
                   "code": "const msg=new import_message.default;msg.write(\"Hello World\");assert.strictEqual(msg.toString(),\"#==============================================#\\n# H E L L O   W O R L D                        #\\n#                                              #\\n#                                              #\\n#                                              #\\n#                                              #\\n#                                              #\\n#==============================================#\\n\")",
                   "err": {},
-                  "uuid": "14a1d281-0369-4d8c-88a6-80f725e1313f",
-                  "parentUUID": "340526fe-523c-49f8-8bcd-f0d59c50301a",
+                  "uuid": "0d43b334-1519-4be2-a4f5-7c039bfd72af",
+                  "parentUUID": "7d0caac5-dd9b-4d55-bf1d-42d4041b5b32",
                   "isHook": false,
                   "skipped": false
                 },
@@ -200,7 +200,7 @@
                   "title": "should accept line & row for positioning",
                   "fullTitle": "Message write() should accept line & row for positioning",
                   "timedOut": false,
-                  "duration": 2,
+                  "duration": 3,
                   "state": "passed",
                   "speed": "fast",
                   "pass": true,
@@ -209,8 +209,8 @@
                   "context": null,
                   "code": "const msg=new import_message.default;msg.write(\"Hello World\",{line:2,row:5});assert.strictEqual(msg.toString(),\"#==============================================#\\n#                                              #\\n#                                              #\\n#           H E L L O   W O R L D              #\\n#                                              #\\n#                                              #\\n#                                              #\\n#==============================================#\\n\")",
                   "err": {},
-                  "uuid": "ccbbd22f-83a9-42f3-ab52-d0a42c9de05e",
-                  "parentUUID": "340526fe-523c-49f8-8bcd-f0d59c50301a",
+                  "uuid": "eb6d7f2e-cad1-4cdd-ac01-17944560cd24",
+                  "parentUUID": "7d0caac5-dd9b-4d55-bf1d-42d4041b5b32",
                   "isHook": false,
                   "skipped": false
                 },
@@ -227,8 +227,8 @@
                   "context": null,
                   "code": "const msg=new import_message.default;msg.write(\"Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt\");assert.strictEqual(msg.toString(),\"#==============================================#\\n# L O R E M   I P S U M   D O L O R   S I T    #\\n# A M E T ,   C O N S E T E T U R              #\\n# S A D I P S C I N G   E L I T R ,   S E D    #\\n# D I A M   N O N U M Y   E I R M O D          #\\n# T E M P O R   I N V I D U N T                #\\n#                                              #\\n#==============================================#\\n\")",
                   "err": {},
-                  "uuid": "b7d8dc7c-881f-48c1-b36f-82bd4924a8d4",
-                  "parentUUID": "340526fe-523c-49f8-8bcd-f0d59c50301a",
+                  "uuid": "3ac134b6-dcdf-4057-8169-d697afc1c070",
+                  "parentUUID": "7d0caac5-dd9b-4d55-bf1d-42d4041b5b32",
                   "isHook": false,
                   "skipped": false
                 },
@@ -245,8 +245,8 @@
                   "context": null,
                   "code": "const msg=new import_message.default;msg.write(\"Lorem-ipsum-dolor-sit-amet\");assert.strictEqual(msg.toString(),\"#==============================================#\\n# L O R E M - I P S U M - D O L O R - S I T -  #\\n#                                              #\\n#                                              #\\n#                                              #\\n#                                              #\\n#                                              #\\n#==============================================#\\n\")",
                   "err": {},
-                  "uuid": "e3a50ac5-d99d-4cf5-8c28-f2a3b88a2e3c",
-                  "parentUUID": "340526fe-523c-49f8-8bcd-f0d59c50301a",
+                  "uuid": "53141809-9c5f-4289-a852-7ab4f5e8ed17",
+                  "parentUUID": "7d0caac5-dd9b-4d55-bf1d-42d4041b5b32",
                   "isHook": false,
                   "skipped": false
                 },
@@ -254,7 +254,7 @@
                   "title": "should allow to use CURRENT and NEXT line flags",
                   "fullTitle": "Message write() should allow to use CURRENT and NEXT line flags",
                   "timedOut": false,
-                  "duration": 2,
+                  "duration": 3,
                   "state": "passed",
                   "speed": "fast",
                   "pass": true,
@@ -263,8 +263,8 @@
                   "context": null,
                   "code": "const msg=new import_message.default;msg.write(\"13:00\",{line:import_message.MessageWriteOptionsLine.CURRENT});msg.write(\"Daily\",{line:import_message.MessageWriteOptionsLine.CURRENT,row:6});msg.write(\"\",{line:import_message.MessageWriteOptionsLine.NEXT});msg.write(\"18:00\",{line:import_message.MessageWriteOptionsLine.NEXT});msg.write(\"Fischst\\xE4bchen, Spinat & Ei\",{line:import_message.MessageWriteOptionsLine.CURRENT,row:6});msg.write(\"\",{line:import_message.MessageWriteOptionsLine.NEXT});msg.write(\"20:00\",{line:import_message.MessageWriteOptionsLine.NEXT});msg.write(\"Sandm\\xE4nnchen\",{line:import_message.MessageWriteOptionsLine.CURRENT,row:6});assert.strictEqual(msg.toString(),\"#==============================================#\\n# 1 3 : 0 0   D A I L Y                        #\\n#                                              #\\n# 1 8 : 0 0   F I S C H S T A E B C H E N ,    #\\n#             S P I N A T   &   E I            #\\n#                                              #\\n# 2 0 : 0 0   S A N D M A E N N C H E N        #\\n#==============================================#\\n\")",
                   "err": {},
-                  "uuid": "d82abbdb-6145-45fc-920a-d9ae5a618370",
-                  "parentUUID": "340526fe-523c-49f8-8bcd-f0d59c50301a",
+                  "uuid": "6b1cd144-6577-40de-b998-e6c08e358f1b",
+                  "parentUUID": "7d0caac5-dd9b-4d55-bf1d-42d4041b5b32",
                   "isHook": false,
                   "skipped": false
                 },
@@ -272,7 +272,7 @@
                   "title": "should remove unsupported words",
                   "fullTitle": "Message write() should remove unsupported words",
                   "timedOut": false,
-                  "duration": 2,
+                  "duration": 1,
                   "state": "passed",
                   "speed": "fast",
                   "pass": true,
@@ -281,31 +281,31 @@
                   "context": null,
                   "code": "const msg=new import_message.default;msg.write(\"\\u{1F4AA}\\u{1F3FC} Gym\");assert.strictEqual(msg.toString(),\"#==============================================#\\n# G Y M                                        #\\n#                                              #\\n#                                              #\\n#                                              #\\n#                                              #\\n#                                              #\\n#==============================================#\\n\")",
                   "err": {},
-                  "uuid": "ecc6078c-0394-4220-b2e8-a7191b1a7bf0",
-                  "parentUUID": "340526fe-523c-49f8-8bcd-f0d59c50301a",
+                  "uuid": "1ac43e24-d3a4-4b9d-8195-e192572f653f",
+                  "parentUUID": "7d0caac5-dd9b-4d55-bf1d-42d4041b5b32",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "14a1d281-0369-4d8c-88a6-80f725e1313f",
-                "ccbbd22f-83a9-42f3-ab52-d0a42c9de05e",
-                "b7d8dc7c-881f-48c1-b36f-82bd4924a8d4",
-                "e3a50ac5-d99d-4cf5-8c28-f2a3b88a2e3c",
-                "d82abbdb-6145-45fc-920a-d9ae5a618370",
-                "ecc6078c-0394-4220-b2e8-a7191b1a7bf0"
+                "0d43b334-1519-4be2-a4f5-7c039bfd72af",
+                "eb6d7f2e-cad1-4cdd-ac01-17944560cd24",
+                "3ac134b6-dcdf-4057-8169-d697afc1c070",
+                "53141809-9c5f-4289-a852-7ab4f5e8ed17",
+                "6b1cd144-6577-40de-b998-e6c08e358f1b",
+                "1ac43e24-d3a4-4b9d-8195-e192572f653f"
               ],
               "failures": [],
               "pending": [],
               "skipped": [],
-              "duration": 11,
+              "duration": 13,
               "root": false,
               "rootEmpty": false,
               "_timeout": 2000
             },
             {
-              "uuid": "243cbacc-81ba-4749-8d09-39e6ef1626d0",
+              "uuid": "5b0cc0f3-14b9-4437-b79e-dc0bc78c36d9",
               "title": "repeat()",
               "fullFile": "/home/runner/work/vestaboard2mqtt/vestaboard2mqtt/test/lib/message.ts",
               "file": "/test/lib/message.ts",
@@ -325,15 +325,15 @@
                   "context": null,
                   "code": "const msg=new import_message.default;msg.repeat(\"\\u{1F7E7}\",{line:2});assert.strictEqual(msg.toString(),\"#==============================================#\\n#                                              #\\n#                                              #\\n# \\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7}\\u{1F7E7} #\\n#                                              #\\n#                                              #\\n#                                              #\\n#==============================================#\\n\")",
                   "err": {},
-                  "uuid": "c42cc72b-735b-4489-8a59-8acf16f3b557",
-                  "parentUUID": "243cbacc-81ba-4749-8d09-39e6ef1626d0",
+                  "uuid": "21b10e23-b4bc-4cae-bc1d-7d4c06c7988b",
+                  "parentUUID": "5b0cc0f3-14b9-4437-b79e-dc0bc78c36d9",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "c42cc72b-735b-4489-8a59-8acf16f3b557"
+                "21b10e23-b4bc-4cae-bc1d-7d4c06c7988b"
               ],
               "failures": [],
               "pending": [],
@@ -344,7 +344,7 @@
               "_timeout": 2000
             },
             {
-              "uuid": "2a87ef40-9c80-4775-aedb-538c8cdb2557",
+              "uuid": "3b156b1a-a385-4780-88da-210e6909e9b4",
               "title": "word2char()",
               "fullFile": "/home/runner/work/vestaboard2mqtt/vestaboard2mqtt/test/lib/message.ts",
               "file": "/test/lib/message.ts",
@@ -355,7 +355,7 @@
                   "title": "should work",
                   "fullTitle": "Message word2char() should work",
                   "timedOut": false,
-                  "duration": 0,
+                  "duration": 1,
                   "state": "passed",
                   "speed": "fast",
                   "pass": true,
@@ -364,8 +364,8 @@
                   "context": null,
                   "code": "assert.deepStrictEqual(import_message.default.word2chars(\"Hello\"),[8,5,12,12,15])",
                   "err": {},
-                  "uuid": "75e19223-9aa2-4e2d-815a-01003a37c1e1",
-                  "parentUUID": "2a87ef40-9c80-4775-aedb-538c8cdb2557",
+                  "uuid": "45667765-068e-422f-8640-91cc56a2869d",
+                  "parentUUID": "3b156b1a-a385-4780-88da-210e6909e9b4",
                   "isHook": false,
                   "skipped": false
                 },
@@ -373,7 +373,7 @@
                   "title": "should handle german Umlaute",
                   "fullTitle": "Message word2char() should handle german Umlaute",
                   "timedOut": false,
-                  "duration": 1,
+                  "duration": 0,
                   "state": "passed",
                   "speed": "fast",
                   "pass": true,
@@ -382,8 +382,8 @@
                   "context": null,
                   "code": "assert.deepStrictEqual(import_message.default.word2chars(\"K\\xE4se\"),[11,1,5,19,5])",
                   "err": {},
-                  "uuid": "70f41675-695b-4636-bfe3-4106b30be6f1",
-                  "parentUUID": "2a87ef40-9c80-4775-aedb-538c8cdb2557",
+                  "uuid": "ae274869-a16e-4cdb-acff-0cd34f4f4899",
+                  "parentUUID": "3b156b1a-a385-4780-88da-210e6909e9b4",
                   "isHook": false,
                   "skipped": false
                 },
@@ -400,8 +400,8 @@
                   "context": null,
                   "code": "assert.deepStrictEqual(import_message.default.word2chars(\"\\u{1F7E5}\\u{1F7E7}\\u{1F7E8}\\u{1F7E9}\\u{1F7E6}\\u{1F7EA}\\u2B1C\\u2B1B\"),[63,64,65,66,67,68,69,0])",
                   "err": {},
-                  "uuid": "8c17c5dc-874e-4f80-b541-af24111ffbfe",
-                  "parentUUID": "2a87ef40-9c80-4775-aedb-538c8cdb2557",
+                  "uuid": "c3bfe83d-8e32-4c0b-9d38-39c6cd61541d",
+                  "parentUUID": "3b156b1a-a385-4780-88da-210e6909e9b4",
                   "isHook": false,
                   "skipped": false
                 },
@@ -418,18 +418,18 @@
                   "context": null,
                   "code": "assert.deepStrictEqual(import_message.default.word2chars(\"H\\xE9llo\"),[8,60,12,12,15])",
                   "err": {},
-                  "uuid": "affddf5c-003d-4f4a-8a4c-9b5526b0562c",
-                  "parentUUID": "2a87ef40-9c80-4775-aedb-538c8cdb2557",
+                  "uuid": "3af4453d-c1f0-49ec-8fb1-5e154f79a723",
+                  "parentUUID": "3b156b1a-a385-4780-88da-210e6909e9b4",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "75e19223-9aa2-4e2d-815a-01003a37c1e1",
-                "70f41675-695b-4636-bfe3-4106b30be6f1",
-                "8c17c5dc-874e-4f80-b541-af24111ffbfe",
-                "affddf5c-003d-4f4a-8a4c-9b5526b0562c"
+                "45667765-068e-422f-8640-91cc56a2869d",
+                "ae274869-a16e-4cdb-acff-0cd34f4f4899",
+                "c3bfe83d-8e32-4c0b-9d38-39c6cd61541d",
+                "3af4453d-c1f0-49ec-8fb1-5e154f79a723"
               ],
               "failures": [],
               "pending": [],
@@ -440,7 +440,7 @@
               "_timeout": 2000
             },
             {
-              "uuid": "9e61dd5b-dfd2-4097-928b-85e09e6bd270",
+              "uuid": "da4ff6f2-52fd-427c-aa96-ff0f49b9efa2",
               "title": "centerLines()",
               "fullFile": "/home/runner/work/vestaboard2mqtt/vestaboard2mqtt/test/lib/message.ts",
               "file": "/test/lib/message.ts",
@@ -451,7 +451,7 @@
                   "title": "should work",
                   "fullTitle": "Message centerLines() should work",
                   "timedOut": false,
-                  "duration": 1,
+                  "duration": 2,
                   "state": "passed",
                   "speed": "fast",
                   "pass": true,
@@ -460,26 +460,26 @@
                   "context": null,
                   "code": "const msg=new import_message.default;msg.write(\"Hello World\");msg.write(\"This is a test.\",{line:import_message.MessageWriteOptionsLine.NEXT});msg.centerLines();assert.strictEqual(msg.toString(),\"#==============================================#\\n#           H E L L O   W O R L D              #\\n#       T H I S   I S   A   T E S T .          #\\n#                                              #\\n#                                              #\\n#                                              #\\n#                                              #\\n#==============================================#\\n\")",
                   "err": {},
-                  "uuid": "9fe7e5c4-6c93-48a1-a8a4-e884a773be74",
-                  "parentUUID": "9e61dd5b-dfd2-4097-928b-85e09e6bd270",
+                  "uuid": "d1e7c932-a67c-42dd-a1e0-5ce806b93e16",
+                  "parentUUID": "da4ff6f2-52fd-427c-aa96-ff0f49b9efa2",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "9fe7e5c4-6c93-48a1-a8a4-e884a773be74"
+                "d1e7c932-a67c-42dd-a1e0-5ce806b93e16"
               ],
               "failures": [],
               "pending": [],
               "skipped": [],
-              "duration": 1,
+              "duration": 2,
               "root": false,
               "rootEmpty": false,
               "_timeout": 2000
             },
             {
-              "uuid": "3a24dc2e-aca9-4573-9c8a-febb67c2f7ce",
+              "uuid": "8025a789-9c9c-4a3b-b3f4-8fd89d28725e",
               "title": "center()",
               "fullFile": "/home/runner/work/vestaboard2mqtt/vestaboard2mqtt/test/lib/message.ts",
               "file": "/test/lib/message.ts",
@@ -499,15 +499,15 @@
                   "context": null,
                   "code": "const msg=new import_message.default;msg.write(\"Hello World\");msg.write(\"This is a test.\",{line:import_message.MessageWriteOptionsLine.NEXT});msg.center();assert.strictEqual(msg.toString(),\"#==============================================#\\n#                                              #\\n#                                              #\\n#       H E L L O   W O R L D                  #\\n#       T H I S   I S   A   T E S T .          #\\n#                                              #\\n#                                              #\\n#==============================================#\\n\")",
                   "err": {},
-                  "uuid": "26f9f32e-d0f4-41ed-83f3-a1b54ec2138a",
-                  "parentUUID": "3a24dc2e-aca9-4573-9c8a-febb67c2f7ce",
+                  "uuid": "7f8a0217-e40e-4942-982c-48565ab90398",
+                  "parentUUID": "8025a789-9c9c-4a3b-b3f4-8fd89d28725e",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "26f9f32e-d0f4-41ed-83f3-a1b54ec2138a"
+                "7f8a0217-e40e-4942-982c-48565ab90398"
               ],
               "failures": [],
               "pending": [],
@@ -518,7 +518,7 @@
               "_timeout": 2000
             },
             {
-              "uuid": "e686d9ea-b7b7-44c8-8ff9-ee970db9960b",
+              "uuid": "c3ee7425-b93f-40a1-bc5b-d40c3b2ff5b4",
               "title": "isEmpty()",
               "fullFile": "/home/runner/work/vestaboard2mqtt/vestaboard2mqtt/test/lib/message.ts",
               "file": "/test/lib/message.ts",
@@ -538,15 +538,15 @@
                   "context": null,
                   "code": "const msg=new import_message.default;assert.strictEqual(msg.isEmpty(),true);msg.write(\"Hi\");assert.strictEqual(msg.isEmpty(),false)",
                   "err": {},
-                  "uuid": "02c625bb-a6e3-4d75-bdfc-2e591121a8f4",
-                  "parentUUID": "e686d9ea-b7b7-44c8-8ff9-ee970db9960b",
+                  "uuid": "35a761a8-d40c-449e-aeff-85562652370e",
+                  "parentUUID": "c3ee7425-b93f-40a1-bc5b-d40c3b2ff5b4",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "02c625bb-a6e3-4d75-bdfc-2e591121a8f4"
+                "35a761a8-d40c-449e-aeff-85562652370e"
               ],
               "failures": [],
               "pending": [],
@@ -557,7 +557,7 @@
               "_timeout": 2000
             },
             {
-              "uuid": "4628dc7b-ffe0-4cfc-8be0-004fabb9e036",
+              "uuid": "41687293-fe43-4625-b098-8408a41598ab",
               "title": "toString()",
               "fullFile": "/home/runner/work/vestaboard2mqtt/vestaboard2mqtt/test/lib/message.ts",
               "file": "/test/lib/message.ts",
@@ -577,8 +577,8 @@
                   "context": null,
                   "code": "const result=new import_message.default().toString();const expected=`#==============================================#\n#                                              #\n#                                              #\n#                                              #\n#                                              #\n#                                              #\n#                                              #\n#==============================================#\n`;assert.strictEqual(result,expected)",
                   "err": {},
-                  "uuid": "8fca6545-ab45-44a6-8ec8-7524dc5e90fe",
-                  "parentUUID": "4628dc7b-ffe0-4cfc-8be0-004fabb9e036",
+                  "uuid": "cd80ea13-31b2-472e-ab8b-7a1394140cce",
+                  "parentUUID": "41687293-fe43-4625-b098-8408a41598ab",
                   "isHook": false,
                   "skipped": false
                 },
@@ -586,7 +586,7 @@
                   "title": "should work with any supported char",
                   "fullTitle": "Message toString() should work with any supported char",
                   "timedOut": false,
-                  "duration": 1,
+                  "duration": 2,
                   "state": "passed",
                   "speed": "fast",
                   "pass": true,
@@ -595,21 +595,21 @@
                   "context": null,
                   "code": "const board=[[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21],[22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,44],[46,47,48,49,50,52,53,54,55,56,59,60,62,63,64,65,66,67,68,69,70,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]];const result=new import_message.default(board).toString();const expected=`#==============================================#\n#   A B C D E F G H I J K L M N O P Q R S T U  #\n# V W X Y Z 1 2 3 4 5 6 7 8 9 0 ! @ # $ ( ) -  #\n# + & = ; : ' \" % , . / ? \\xB0 \\u{1F7E5}\\u{1F7E7}\\u{1F7E8}\\u{1F7E9}\\u{1F7E6}\\u{1F7EA}\\u2B1C\\uFE0F     #\n#                                              #\n#                                              #\n#                                              #\n#==============================================#\n`;assert.strictEqual(result,expected)",
                   "err": {},
-                  "uuid": "2501fac1-d11f-454c-9e8e-f9d5cc96c298",
-                  "parentUUID": "4628dc7b-ffe0-4cfc-8be0-004fabb9e036",
+                  "uuid": "0fd9b75c-88a8-453f-8512-676781bc4e5b",
+                  "parentUUID": "41687293-fe43-4625-b098-8408a41598ab",
                   "isHook": false,
                   "skipped": false
                 }
               ],
               "suites": [],
               "passes": [
-                "8fca6545-ab45-44a6-8ec8-7524dc5e90fe",
-                "2501fac1-d11f-454c-9e8e-f9d5cc96c298"
+                "cd80ea13-31b2-472e-ab8b-7a1394140cce",
+                "0fd9b75c-88a8-453f-8512-676781bc4e5b"
               ],
               "failures": [],
               "pending": [],
               "skipped": [],
-              "duration": 2,
+              "duration": 3,
               "root": false,
               "rootEmpty": false,
               "_timeout": 2000
